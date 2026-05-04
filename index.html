@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Income Tax Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="nav">
+    <button id="calcBtn" class="active" onclick="showSection('calculator')">Calculator</button>
+    <button id="aboutBtn" onclick="showSection('about')">About Us</button>
+</div>
+
+<!-- CALCULATOR -->
+<div id="calculatorSection">
+<div class="container">
+    <h2>Income Tax Calculator</h2>
+
+    <h3>Income</h3>
+
+    <label>Salary Income</label>
+    <input type="number" id="salary" placeholder="Enter salary" min="0">
+
+    <label>Other Income</label>
+    <input type="number" id="otherIncome" placeholder="Freelance, etc." min="0">
+
+    <label>Interest Income</label>
+    <input type="number" id="interestIncome" placeholder="Bank interest" min="0">
+
+    <label>Rental Income</label>
+    <input type="number" id="rentalIncome" placeholder="House rent" min="0">
+
+    <h3>Deductions</h3>
+
+    <label>80C</label>
+    <input type="number" id="deduction80C" placeholder="Max ₹1,50,000" min="0">
+
+    <label>80D</label>
+    <input type="number" id="deduction80D" placeholder="Medical insurance" min="0">
+
+    <label>80G</label>
+    <input type="number" id="deduction80G" placeholder="Donations" min="0">
+
+    <button onclick="calculateTax()">Calculate Tax</button>
+
+    <div id="result"></div>
+
+    <p class="note">
+        *Simplified calculator based on slab system
+    </p>
+</div>
+</div>
+
+<!-- ABOUT -->
+<div id="aboutSection" class="container" style="display:none;">
+    <h2>About This Project</h2>
+
+    <p>
+        This Income Tax Calculator is a basic web project built using HTML, CSS, and JavaScript.
+        It calculates tax using income, deductions, rebate, and cess.
+    </p>
+
+    <h3>Team Members</h3>
+
+    <div class="member">
+        <p><strong>Parth Sood</strong></p>
+        <p>
+            🔗 <a href="https://www.linkedin.com/in/parth-9b3121407/" target="_blank">LinkedIn</a> |
+            💻 <a href="https://github.com/twilightshines" target="_blank">GitHub</a>
+        </p>
+    </div>
+
+    <div class="member">
+        <p><strong>Pranav Kumar</strong></p>
+        <p>
+            🔗 <a href="https://www.linkedin.com/in/pranav-kumar-8582843a4" target="_blank">LinkedIn</a> |
+            💻 <a href="https://github.com/Pranav-Dev12" target="_blank">GitHub</a>
+        </p>
+    </div>
+
+    <h3>Guided By</h3>
+
+    <div class="member">
+        <img src="teacher.png" class="teacher-img">
+
+        <p><strong>Dr. Abhishek Thakur</strong></p>
+
+        <p>
+            🔗 <a href="https://www.linkedin.com/in/dr-abhishek-thakur-00123321/" target="_blank">LinkedIn</a>
+        </p>
+    </div>
+
+    <h3>Feedback</h3>
+    <p>“Easy to use and understand.”</p>
+    <p>“Good for learning basic tax concepts.”</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
